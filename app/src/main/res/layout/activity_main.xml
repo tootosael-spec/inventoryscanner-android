@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#F4F7F5" android:padding="14dp" android:layoutDirection="rtl">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="جرد المنتجات" android:textSize="24sp" android:textStyle="bold" android:textColor="#145A45" android:gravity="center" android:padding="8dp"/>
+    <FrameLayout android:id="@+id/cameraContainer" android:layout_width="match_parent" android:layout_height="220dp" android:background="#152B25">
+        <androidx.camera.view.PreviewView android:id="@+id/previewView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:text="وجّه الكاميرا نحو الباركود" android:textColor="#FFFFFF" android:background="#99000000" android:padding="8dp"/>
+    </FrameLayout>
+    <TextView android:id="@+id/productName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="امسح باركود المنتج للبدء" android:textSize="17sp" android:textStyle="bold" android:textColor="#18352C" android:paddingTop="12dp"/>
+    <EditText android:id="@+id/quantityInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="الكمية" android:inputType="number" android:text="1"/>
+    <Button android:id="@+id/addButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="إضافة إلى الجرد" android:enabled="false"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="قائمة الجرد" android:textColor="#145A45" android:textStyle="bold" android:textSize="18sp"/>
+        <Button android:id="@+id/exportButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تصدير Excel"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/productsList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false"/>
+</LinearLayout>
