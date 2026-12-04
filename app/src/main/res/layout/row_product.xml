@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="12dp" android:layoutDirection="rtl">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@android:id/text1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="16sp" android:textColor="#18352C"/>
+        <TextView android:id="@android:id/text2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="#66736D"/>
+    </LinearLayout>
+    <ImageButton android:id="@+id/deleteButton" android:layout_width="44dp" android:layout_height="44dp" android:src="@android:drawable/ic_menu_delete" android:contentDescription="حذف" android:background="?attr/selectableItemBackgroundBorderless"/>
+</LinearLayout>
